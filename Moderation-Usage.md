@@ -1,4 +1,4 @@
-### The most crucial part of Liquid is Moderation.
+## The most crucial part of Liquid is Moderation.
 
 The main point and focus of the bot are to ensure that Moderating a server has never been easier. The simplicity of the commands and human-understandable errors are the reason why Liquid is functionally one of the better bots regarding Moderation.
 
