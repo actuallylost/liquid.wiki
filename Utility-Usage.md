@@ -1,4 +1,4 @@
-### Utility is the second most important aspect of Liquid.
+### Utility is another important aspect of Liquid.
 
 It essentially makes every tool that you would ever need whilst using Discord available to you, by typing one command. Whether you'd like to check when someone joined Discord, make an announcement in a channel, or even be reminded about something you might've forgotten, Liquid does it all.
 
