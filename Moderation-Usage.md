@@ -2,8 +2,6 @@
 
 The main point and focus of the bot are to ensure that Moderating a server has never been easier. The simplicity of the commands and human-understandable errors are the reason why Liquid is functionally one of the better bots regarding Moderation.
 
-_Every command will be migrated over to slash commands later in development._
-
 #### Basic Commands
 
 * Punishments | `+punishments <user|snowflake>`
