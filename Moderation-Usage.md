@@ -4,7 +4,7 @@ The main point and focus of the bot are to ensure that Moderating a server has n
 
 _Every command will be migrated over to slash commands later in development._
 
-## Basic Commands
+#### Basic Commands
 
 * Punishments | `+punishments <user|snowflake>`
 * Note | `+note <user|snowflake> <note>`
@@ -13,7 +13,7 @@ _Every command will be migrated over to slash commands later in development._
 * Ban | `+ban <user|snowflake> [reason]`
 * Unban | `+unban <user|snowflake> [reason]`
 
-## Utility Commands
+#### Utility Commands
 
 * Chat Lock | `+clock`
 * Server Lock | `+slock`
